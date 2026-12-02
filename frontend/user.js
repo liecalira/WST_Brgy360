@@ -70,7 +70,7 @@ document.addEventListener('DOMContentLoaded', function () {
       name: 'First-Time Jobseeker (RA 11261)',
       fee: 'FREE',
       isFree: true,
-      turnaround: '1 Working Day',
+      turnaround: 'Same Day / 1 Day',
       desc: 'Issued free of charge under RA 11261 to first-time jobseekers applying for government credentials.',
       requirements: 'Oath of Undertaking signed before Punong Barangay'
     },
