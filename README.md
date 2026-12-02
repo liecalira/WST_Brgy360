@@ -1,20 +1,63 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Brgy360: A Data-Driven Decision Support System for Barangay Public Service Management
 
-# Run and deploy your AI Studio app
+**Brgy360** is a web-based system designed to improve public service management in Barangay Pallocan Kanluran, Batangas City. It provides residents and the public with easier access to barangay information, announcements, service requests, concerns, community proposals, projects, and budget transparency.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/4eb05d4e-e23a-4885-aaf7-212b083869db
+- **Public View** – Access barangay announcements, projects, services, and budget information without creating an account.
+- **Resident Portal** – Register, log in, request barangay documents, submit concerns, and propose community projects.
+- **Admin Dashboard** – Manage resident accounts, service requests, concerns, proposals, announcements, projects, and budget records.
+- **Map Integration** – View directions from the resident's location to the barangay hall using OpenStreetMap.
+- **Email Notifications** – Receive automated email notifications for relevant system updates.
+
+## Technologies Used
+
+- HTML, CSS, and JavaScript
+- Node.js
+- Nodemailer – Automated email notifications
+- OpenStreetMap – Map and location functionality
+- GitHub – Source code management and collaboration
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+**Prerequisites:**
+- Node.js
+- npm
 
+**Installation Steps:**
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/liecalira/WST_Brgy360.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd WST_Brgy360
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Configure the required environment variables in your `.env.local` file, if applicable.
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+6. Open the local URL displayed in your terminal to access Brgy360.
+
+## Repository
+
+GitHub: https://github.com/liecalira/WST_Brgy360.git
+
+---
+
+**Brgy360 – Your Barangay, All in One.**
