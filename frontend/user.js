@@ -32,18 +32,18 @@ document.addEventListener('DOMContentLoaded', function () {
     {
       id: 'clearance',
       name: 'Barangay Clearance',
-      fee: '₱50.00',
-      isFree: false,
-      turnaround: '1–2 Working Days',
+      fee: 'FREE',
+      isFree: true,
+      turnaround: 'Same Day / 1 Day',
       desc: 'Official clearance certifying good moral character and no pending derogatory record in Barangay Pallocan West.',
       requirements: 'Valid Govt ID, Cedula / Community Tax Certificate'
     },
     {
       id: 'residency',
       name: 'Certificate of Residency',
-      fee: '₱50.00',
-      isFree: false,
-      turnaround: '1–2 Working Days',
+      fee: 'FREE',
+      isFree: true,
+      turnaround: 'Same Day / 1 Day',
       desc: 'Attestation that the applicant is a bonafide resident living at their declared address in the barangay.',
       requirements: 'Proof of Address / Utility bill, 1 Valid ID'
     },
@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', function () {
       name: 'Barangay Business Clearance',
       fee: '₱200.00',
       isFree: false,
-      turnaround: '2–3 Working Days',
+      turnaround: 'Same Day / 1 Day',
       desc: 'Prerequisite clearance for commercial establishments, sari-sari stores, and enterprises operating in Pallocan West.',
       requirements: 'DTI / SEC Registration, Contract of Lease / Land Title'
     },
@@ -79,7 +79,7 @@ document.addEventListener('DOMContentLoaded', function () {
       name: 'Katarungang Pambarangay Mediation',
       fee: 'FREE',
       isFree: true,
-      turnaround: '3–5 Working Days',
+      turnaround: '1–3 Working Days',
       desc: 'Formal filing for amicable community dispute conciliation before the Lupon Tagapamayapa.',
       requirements: 'Complete narrative of complaint and parties involved'
     }

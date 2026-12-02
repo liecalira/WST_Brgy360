@@ -1897,8 +1897,8 @@ document.addEventListener('DOMContentLoaded', function () {
       title: 'Barangay Clearance',
       category: 'CLEARANCE',
       description: 'Official clearance certifying residency, good moral standing, and no pending derogatory record in the barangay.',
-      processingTime: '1 business day',
-      fee: '₱50.00 (Free for First-Time Jobseekers)',
+      processingTime: 'Same day',
+      fee: 'Free of Charge',
       requirements: [
         'Valid Government-issued ID',
         'Recent 1x1 or 2x2 ID Photo',
@@ -1917,8 +1917,8 @@ document.addEventListener('DOMContentLoaded', function () {
       title: 'Certificate of Residency',
       category: 'CERTIFICATION',
       description: 'Authenticates continuous, active residency of a citizen within their designated purok.',
-      processingTime: 'Same day (within 4 hours)',
-      fee: '₱50.00',
+      processingTime: 'Same day',
+      fee: 'Free of Charge',
       requirements: [
         'Any valid ID bearing current local address',
         'Minimum of six (6) months continuous residence in the barangay',
@@ -1971,7 +1971,7 @@ document.addEventListener('DOMContentLoaded', function () {
       title: 'First-Time Jobseeker Assistance (RA 11261)',
       category: 'YOUTH & EMPLOYMENT',
       description: 'Statutory certification exempting first-time jobseekers from paying government fees.',
-      processingTime: '1 business day',
+      processingTime: 'Same day',
       fee: 'Free of Charge',
       requirements: [
         'Duly administered Oath of Undertaking',
